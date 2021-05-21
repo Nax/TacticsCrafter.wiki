@@ -8,7 +8,7 @@ Every time one of these functions takes an address, it's a runtime address (0x08
 Write a byte to the given address.
 
 Example:
-```
+```lua
 Patch.write8(0x08901234, 0xdd)
 ```
 
@@ -18,7 +18,7 @@ Write a half to the given address.
 Does not need to be aligned.
 
 Example:
-```
+```lua
 Patch.write16(0x08901234, 0xccdd)
 ```
 
@@ -28,7 +28,7 @@ Write a word to the given address.
 Does not need to be aligned.
 
 Example:
-```
+```lua
 Patch.write32(0x08901234, 0xaabbccdd)
 ```
 
@@ -38,7 +38,7 @@ Write a NUL-terminated string to the given address.
 The string will be encoded as-is. As such, this should only be used to write strings consumed by PSP APIs.
 
 Example:
-```
+```lua
 Patch.cstring(0x08901234, "disc0:/PSP_GAME/SYSDIR/BOOT.BIN")
 ```
 
@@ -48,6 +48,6 @@ Write a **non-terminated** string to the given address.
 Rarely useful. Can occasionaly be used to partially replace an existing string.
 
 Example:
-```
+```lua
 Patch.string(0x08901234, "disc1")
 ```
