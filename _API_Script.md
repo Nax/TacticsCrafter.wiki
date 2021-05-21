@@ -6,7 +6,7 @@ Defines some metadata about your script. This is the only mandatory call to prod
 
 Example:
 
-```
+```lua
 Script.properties({
   name = 'Slowdown Fix',
   description = 'Removes the slowdown during effects',
@@ -25,6 +25,6 @@ This will be reflected as a checkbox in the application.
 The default value of the option is controlled by `default_value`, which itself defaults to false.
 
 Example:
-```
+```lua
 local foo = Script.opt_bool("foo", "Use foo", true)
 ```
