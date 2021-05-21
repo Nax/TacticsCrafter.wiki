@@ -2,7 +2,7 @@
 
 ## Memory.alloc(size)
 
-Allocates a new buffer inside BOOT.BIN and return its address.  
+Allocates a new buffer inside (E)BOOT.BIN and return its address.  
 The allocation is always word-aligned and thus suitable for machine code or any load/store instruction.
 
 Example:
