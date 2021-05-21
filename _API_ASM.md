@@ -20,7 +20,7 @@ Allocates a buffer big enough to contain the given assembled code and assemble i
 Returns the allocated address.  
 
 Example:
-```
+```lua
 local addr = ASM.new([[
   jr ra
   li v0, 0
