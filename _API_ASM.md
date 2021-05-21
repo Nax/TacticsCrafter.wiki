@@ -7,7 +7,7 @@ This API exposes a fully functional MIPS assembler.
 Assemble the given source assembly at the target address.
 
 Example:
-```
+```lua
 ASM.patch(0x08901234, [[
   li a0, 0x12345678
   j sceIoOpen
