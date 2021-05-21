@@ -1,6 +1,6 @@
 # Script API
 
-## properties(props)
+## Script.properties(props)
 
 Defines some metadata about your script. This is the only mandatory call to produce a working script.
 
