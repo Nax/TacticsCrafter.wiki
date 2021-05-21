@@ -1,3 +1,3 @@
 Welcome to the TacticsCrafter wiki!
 
-[[API|API Reference]]
+[[API Reference|API]]
