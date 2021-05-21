@@ -1,4 +1,4 @@
-# The Script API
+# Script API
 
 ## properties(props)
 
